@@ -1,0 +1,17 @@
+{
+  "name": "yapsy",
+  "version": "1.0.0",
+  "description": "Yapsy desktop app",
+  "author": "Yapsy",
+  "homepage": "https://github.com",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "build": "electron-builder --publish never" },
+  "devDependencies": { "electron": "^37.0.0", "electron-builder": "^26.0.0" },
+  "build": {
+    "appId": "app.yapsy.desktop",
+    "productName": "Yapsy",
+    "files": ["main.js", "config.json", "icon.png"],
+    "win": { "target": "nsis", "icon": "icon.png", "artifactName": "Yapsy-Setup.exe" },
+    "linux": { "target": ["AppImage", "deb"], "icon": "icon.png", "category": "Network", "maintainer": "Yapsy", "artifactName": "Yapsy.${ext}" }
+  }
+}
