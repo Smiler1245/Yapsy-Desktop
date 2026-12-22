@@ -1,7 +1,7 @@
 {
   "name": "yapsy",
-  "version": "1.0.0",
-  "description": "Yapsy desktop app",
+  "version": "1.0.3",
+  "description": "Yapsy Desktop App",
   "author": "Yapsy",
   "homepage": "https://github.com",
   "main": "main.js",
